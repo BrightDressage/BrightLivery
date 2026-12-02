@@ -284,3 +284,12 @@ img{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-tou
 .board .arrive .inc{padding:0 0 26px}
 @media (max-width:560px){.board .arrive{padding:0 20px}}
 .credit a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+
+/* Christmas: falling snow over the hero (remove .snow div in index.html to switch off) */
+.hero .snow{position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.85;
+background-image:radial-gradient(circle at 43% 21%,rgba(255,255,255,.9) 1.2px,rgba(255,255,255,0) 2.4px),radial-gradient(circle at 52% 85%,rgba(255,255,255,.9) 1.2px,rgba(255,255,255,0) 2.4px),radial-gradient(circle at 8% 11%,rgba(255,255,255,.9) 1.2px,rgba(255,255,255,0) 2.4px),radial-gradient(circle at 70% 14%,rgba(255,255,255,.9) 1.2px,rgba(255,255,255,0) 2.4px),radial-gradient(circle at 48% 76%,rgba(255,255,255,.9) 1.2px,rgba(255,255,255,0) 2.4px),radial-gradient(circle at 9% 66%,rgba(255,255,255,.9) 1.2px,rgba(255,255,255,0) 2.4px),radial-gradient(circle at 29% 6%,rgba(255,255,255,.9) 1.8px,rgba(255,255,255,0) 3.0px),radial-gradient(circle at 13% 57%,rgba(255,255,255,.9) 1.8px,rgba(255,255,255,0) 3.0px),radial-gradient(circle at 55% 10%,rgba(255,255,255,.9) 1.8px,rgba(255,255,255,0) 3.0px),radial-gradient(circle at 32% 13%,rgba(255,255,255,.9) 1.8px,rgba(255,255,255,0) 3.0px),radial-gradient(circle at 72% 56%,rgba(255,255,255,.9) 1.8px,rgba(255,255,255,0) 3.0px),radial-gradient(circle at 9% 74%,rgba(255,255,255,.9) 2.6px,rgba(255,255,255,0) 3.8px),radial-gradient(circle at 17% 30%,rgba(255,255,255,.9) 2.6px,rgba(255,255,255,0) 3.8px),radial-gradient(circle at 82% 82%,rgba(255,255,255,.9) 2.6px,rgba(255,255,255,0) 3.8px),radial-gradient(circle at 76% 9%,rgba(255,255,255,.9) 2.6px,rgba(255,255,255,0) 3.8px);
+background-size:180px 180px,180px 180px,180px 180px,180px 180px,180px 180px,180px 180px,290px 290px,290px 290px,290px 290px,290px 290px,290px 290px,430px 430px,430px 430px,430px 430px,430px 430px;
+animation:bl-snow 24s linear infinite}
+.hero .hero-in{z-index:2}
+@keyframes bl-snow{from{background-position:0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0,0 0}to{background-position:40px 720px,40px 720px,40px 720px,40px 720px,40px 720px,40px 720px,-30px 870px,-30px 870px,-30px 870px,-30px 870px,-30px 870px,60px 860px,60px 860px,60px 860px,60px 860px}}
+@media (prefers-reduced-motion:reduce){.hero .snow{animation:none}}
