@@ -12,7 +12,7 @@
 
 /* AVAILABILITY: change 'open' to 'full' and republish. */
 (function(){
-  var AVAILABILITY={full:'full',camp:'open',holiday:'open',short:'open'};
+  var AVAILABILITY={full:'full',camp:'open',holiday:'full',short:'full'};
   var NAMES={full:'Full Livery',camp:'Boot Camp',holiday:'Holiday Livery',short:'Short Stay'};
   document.querySelectorAll('.rate[data-service]').forEach(function(card){
     var k=card.getAttribute('data-service'),open=AVAILABILITY[k]==='open',n=NAMES[k];
@@ -25,7 +25,7 @@
     a.setAttribute('aria-label',(open?'Enquire about ':'Join the waitlist for ')+n);
     card.querySelector('.price').appendChild(a);
     a.addEventListener('click',function(){
-      document.getElementById('f-service').value=(!open&&k==='full')?'Join Full Livery waitlist':n;
+      document.getElementById('f-service').value=open?n:'Join '+n+' waitlist';
       var m=document.getElementById('f-msg');
       if(!open&&!m.value)m.value='Please add me to the '+n+' waitlist. ';
     });
